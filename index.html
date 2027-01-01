@@ -1,0 +1,572 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Praful Jethva | HTML Email Developer | HTML Email & ESP Templates</title>
+<meta name="description" content="Praful Jethva is an HTML Email Developer with 7+ years of experience in responsive HTML email development, Outlook compatibility, ESP templates, email automation and campaign landing pages.">
+<meta name="author" content="Praful Jethva">
+<!-- Add your canonical URL after connecting your custom domain. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Praful Jethva | HTML Email Developer">
+<meta property="og:description" content="Pixel-perfect, responsive HTML emails built to perform across devices and email clients.">
+<!-- Add your live website URL to og:url after publishing. -->
+<!-- Add your social preview image URL after uploading it. -->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EPJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Optional Google Analytics: replace G-XXXXXXX and uncomment
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXX');</script>
+-->
+<style>
+:root{
+  --navy:#0a0f2c; --navy-2:#11183d; --card:rgba(255,255,255,.04); --line:rgba(255,255,255,.09);
+  --text:#e6e9f5; --muted:#9aa3c7; --blue:#3b82f6; --purple:#8b5cf6; --grad:linear-gradient(135deg,#3b82f6,#8b5cf6);
+  --radius:20px; --shadow:0 20px 50px -20px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Manrope,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--navy);color:var(--text);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(60% 40% at 80% 0%,rgba(139,92,246,.22),transparent 70%),radial-gradient(50% 40% at 0% 20%,rgba(59,130,246,.18),transparent 70%);pointer-events:none;z-index:-1}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92%);margin:auto}
+section{padding:85px 0;position:relative}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:14px}
+.lead{color:var(--muted);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;font-family:inherit}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 30px -10px rgba(139,92,246,.7)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 36px -10px rgba(139,92,246,.85)}
+.btn-ghost{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--blue);transform:translateY(-3px)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);transition:transform .35s,border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.5);box-shadow:0 30px 60px -20px rgba(59,130,246,.25)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:background .3s,backdrop-filter .3s}
+header.scrolled{background:rgba(10,15,44,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-weight:800;letter-spacing:.08em;font-size:1rem}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.menu{display:flex;gap:30px;list-style:none;font-size:.92rem;color:var(--muted)}
+.menu a{transition:color .2s}
+.menu a:hover{color:#fff}
+.nav-cta{display:flex;align-items:center;gap:14px}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;width:44px;height:44px;font-size:1.5rem}
+.drawer{display:none}
+@media(max-width:960px){
+  .menu,.nav-cta .btn{display:none}
+  .burger{display:block}
+  .drawer{display:block;position:fixed;inset:76px 0 auto 0;background:rgba(10,15,44,.97);backdrop-filter:blur(14px);padding:20px 6%;transform:translateY(-120%);transition:transform .35s;border-bottom:1px solid var(--line)}
+  .drawer.open{transform:none}
+  .drawer a{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+}
+
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:150px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,4.6rem)}
+.hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(1.2rem,2.2vw,1.5rem);font-weight:600;margin:18px 0 12px;color:#fff}
+.hero p.desc{color:var(--muted);max-width:540px;margin-bottom:34px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.badge{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:.85rem;color:var(--muted);margin-bottom:22px;background:rgba(255,255,255,.03)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 12px #22c55e}
+.devices{position:relative;height:440px}
+.dev{position:absolute;background:#0d1330;border:1px solid rgba(255,255,255,.12);box-shadow:var(--shadow);overflow:hidden}
+.dev .screen{width:100%;height:100%;background:#f4f6fb;color:#1b2140;padding:12px;overflow:hidden;font-size:9px}
+.dev-desktop{left:0;top:30px;width:100%;height:85%;border-radius:14px}
+.dev-desktop::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:#0d1330}
+.dev-tablet{right:14%;top:0;width:200px;height:270px;border-radius:20px;border-width:6px}
+.dev-mobile{right:0;bottom:0;width:120px;height:240px;border-radius:22px;border-width:5px}
+.bar{height:22px;border-radius:5px;background:var(--grad);margin-bottom:8px;opacity:.9}
+.mail-block{background:#fff;border-radius:6px;padding:8px;margin-bottom:6px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.mail-block b{display:block;font-size:10px;margin-bottom:3px}
+.mail-block span{display:block;height:4px;border-radius:3px;background:#d7dcee;margin:3px 0}
+.mail-img{height:56px;border-radius:5px;background:linear-gradient(120deg,#c4b5fd,#93c5fd);margin:6px 0}
+.btn-mini{display:inline-block;padding:4px 10px;background:#3b82f6;color:#fff;border-radius:4px;font-weight:700;font-size:8px}
+.float{position:absolute;left:4%;bottom:10px;background:rgba(17,24,61,.9);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:.8rem;box-shadow:var(--shadow);backdrop-filter:blur(8px)}
+.float strong{display:block;color:#fff}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:50px}
+  .devices{height:380px;max-width:520px;margin:auto;width:100%}
+}
+@media(max-width:560px){
+  .devices{height:320px}
+  .dev-desktop{width:92%;height:220px}
+  .dev-tablet{right:6%;width:150px;height:200px}
+  .dev-mobile{width:92px;height:184px}
+  .float{display:none}
+}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.avatar{aspect-ratio:1/1;border-radius:28px;background:var(--grad);display:grid;place-items:center;font-size:clamp(4rem,10vw,6rem);font-weight:800;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+/*.avatar::after{content:"Praful Jethva";position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:.7rem;font-weight:600;opacity:.75;letter-spacing:.04em}
+*/.chips{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 30px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.9rem;font-weight:600;transition:border-color .2s,transform .2s}
+.chip:hover{border-color:var(--purple);transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+.stat{padding:22px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.stat strong{display:block;font-size:1.9rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.85rem;color:var(--muted)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}.avatar{max-width:340px}}
+
+/* Services */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.svc{padding:24px}
+.svc .ico{width:44px;height:44px;border-radius:12px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px;color:#fff;font-weight:800;font-size:.85rem}
+.svc h3{font-size:1.05rem;margin-bottom:8px}
+.svc p{font-size:.9rem;color:var(--muted)}
+@media(max-width:1000px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid-4{grid-template-columns:1fr}}
+
+/* Portfolio */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}
+.filters button{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--muted);font:600 .85rem Manrope,sans-serif;cursor:pointer;transition:.2s}
+.filters button.active,.filters button:hover{background:var(--grad);color:#fff;border-color:transparent}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work-card{padding:0;overflow:hidden}
+.preview{height:340px;background:linear-gradient(160deg,#1e2a6b,#2d1b69);display:flex;justify-content:center;align-items:center;padding:12px;position:relative}
+.preview img{display:block;width:100%;height:100%;object-fit:contain;border-radius:8px;background:#11183d; padding:20px 10px;}
+.work-card .preview-link{display:block;min-height:0}
+.preview .mail{width:70%;background:#fff;border-radius:10px 10px 0 0;padding:12px;color:#1b2140;transition:transform .5s}
+.work-card:hover .mail{transform:translateY(-14px)}
+.mail .hdr{height:10px;width:50%;background:var(--grad);border-radius:4px;margin-bottom:10px}
+.mail .ln{height:5px;background:#d7dcee;border-radius:3px;margin:6px 0}
+.mail .blk{height:50px;background:linear-gradient(120deg,#c4b5fd,#93c5fd);border-radius:6px;margin:10px 0}
+.work-body{padding:24px}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--purple)}
+.work-body h3{font-size:1.15rem;margin:8px 0 6px}
+.work-body .meta{font-size:.88rem;color:var(--muted);margin-bottom:18px}
+.work-body .btn{padding:10px 18px;font-size:.85rem}
+@media(max-width:960px){.work{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.work{grid-template-columns:1fr}}
+.note{font-size:.85rem;color:var(--muted);margin-top:24px;font-style:italic}
+
+/* Platforms */
+.plat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.plat div{padding:26px 12px;text-align:center;border-radius:16px;border:1px solid var(--line);background:var(--card);font-weight:800;font-size:1rem;transition:transform .3s,border-color .3s}
+.plat div:hover{transform:translateY(-5px);border-color:var(--blue)}
+.plat small{display:block;font-weight:500;font-size:.75rem;color:var(--muted);margin-top:4px}
+@media(max-width:800px){.plat{grid-template-columns:repeat(2,1fr)}}
+
+/* Why / Process */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.grid-3 h3{font-size:1.1rem;margin-bottom:8px}
+.grid-3 p{color:var(--muted);font-size:.93rem}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid-3{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{padding:26px 20px;border-radius:18px;border:1px solid var(--line);background:var(--card);position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:1.6rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
+.step h3{font-size:1rem;margin-bottom:6px}
+.step p{font-size:.85rem;color:var(--muted)}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* Testimonials */
+.placeholder{border:1px dashed rgba(139,92,246,.5);text-align:center;color:var(--muted)}
+.placeholder strong{display:block;color:#fff;margin-bottom:8px}
+.quote-mark{font-size:3rem;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+.links{list-style:none;margin-top:28px;display:grid;gap:14px}
+.links a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,transform .2s}
+.links a:hover{border-color:var(--blue);transform:translateX(4px)}
+.links b{color:#fff;display:block;font-size:.95rem}
+.links small{color:var(--muted)}
+form.card{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:600;color:#cdd3ee}
+input,select,textarea{font:inherit;color:var(--text);background:rgba(10,15,44,.7);border:1px solid var(--line);border-radius:12px;padding:13px 15px;transition:border-color .2s,box-shadow .2s;width:100%}
+select option{background:var(--navy)}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 4px rgba(139,92,246,.2)}
+form .btn{justify-content:center;grid-column:1/-1}
+.status{grid-column:1/-1;font-size:.9rem;min-height:1.2em;color:var(--muted)}
+.status.ok{color:#4ade80}.status.err{color:#f87171}
+.hp{position:absolute;left:-9999px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+@media(max-width:560px){form.card{grid-template-columns:1fr;padding:22px}}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:50px 0 30px;margin-top:20px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+.foot nav{display:flex;flex-wrap:wrap;gap:22px;color:var(--muted);font-size:.9rem}
+.foot nav a:hover,.social a:hover{color:#fff}
+.social{display:flex;gap:12px;margin-top:14px}
+.social a{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--muted);transition:.2s}
+.social a:hover{border-color:var(--blue)}
+.copy{width:100%;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="container nav">
+    <a href="#home" class="logo" aria-label="Praful Jethva home">PRAFUL <span>JETHVA</span></a>
+    <ul class="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#platforms">Platforms</a></li>
+      <li><a href="#why">Why Choose Me</a></li>
+      <li><a href="#agencies">For Agencies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">Let's Discuss Your Project</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">&#9776;</button>
+    </div>
+  </div>
+  <nav class="drawer" id="drawer" aria-label="Mobile">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#platforms">Platforms</a><a href="#why">Why Choose Me</a><a href="#agencies">For Agencies</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="badge"><i></i> Available for Freelance & Agency Projects </span>
+      <h1>HTML <span class="grad">Email Developer</span></h1>
+      <p class="sub">Pixel-Perfect Emails. Built to Perform.</p>
+      <p class="desc">I turn Figma and PSD designs into responsive, production-ready HTML emails that look consistent across devices and major email clients. From pixel-perfect coding to ESP-ready templates, I help brands and agencies deliver better inbox experiences.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Let's Discuss Your Project</a>
+      </div>
+    </div>
+    <div class="devices reveal" aria-hidden="true">
+      <div class="dev dev-desktop"><div class="screen">
+       
+        <img src="images/Html-email-developer-workspace.png">
+        
+      </div></div>
+      
+      
+      
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="avatar reveal" role="img" ><img src="images/praful- photo.png"></div>
+    <div class="reveal">
+      <span class="eyebrow">About Me</span>
+      <h2>Experienced HTML Email Developer, 7+ years in the craft</h2>
+      <p class="lead">I'm Praful Jethva, an HTML Email Developer. I turn email designs from Figma and PSD files into clean, production-ready HTML that renders consistently in inboxes and works with the ESPs marketing teams rely on.</p>
+      <div class="chips">
+        <span class="chip">HTML Email Development</span>
+        <span class="chip">Responsive Email Coding</span>
+        <span class="chip">Outlook Compatibility</span>
+        <span class="chip">Modular Email Template</span>
+        <span class="chip">Email Campaign Management</span>
+        <span class="chip">ESP Integration</span>
+        <span class="chip">Email & Newsletter Design</span>
+        <span class="chip">Email QA &amp; Testing</span>
+        
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>7+</strong><span>Years in email development</span></div>
+        <div class="stat"><strong>8</strong><span>Core focus areas</span></div>
+        <div class="stat"><strong>50+</strong><span>Featured ESP platforms</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Services</span>
+      <h2>Email development, end to end</h2>
+      <p class="lead">From design handoff to a tested, deployable template in your ESP.</p>
+    </div>
+    <div class="grid-4" style="margin-top:44px">
+      <article class="card svc reveal"><div class="ico">HTML</div><h3>HTML Email Development</h3><p>Clean, table-based email code built for reliable rendering across popular inboxes.</p></article>
+      <article class="card svc reveal"><div class="ico">RWD</div><h3>Responsive Email Templates</h3><p>Mobile-friendly layouts that adapt smoothly across desktop, tablet and phone screens.</p></article>
+      <article class="card svc reveal"><div class="ico">FIG</div><h3>Figma to HTML Email</h3><p>Accurate conversion of approved Figma designs into production-ready email code.</p></article>
+      <article class="card svc reveal"><div class="ico">PSD</div><h3>PSD to HTML Email</h3><p>Photoshop designs transformed into responsive, maintainable email templates.</p></article>
+      <article class="card svc reveal"><div class="ico">OL</div><h3>Outlook-Compatible Emails</h3><p>Careful fallbacks and conditional code to improve rendering in Microsoft Outlook.</p></article>
+      <article class="card svc reveal"><div class="ico">ESP</div><h3>ESP Email Templates</h3><p>Custom templates and editable modules built around your email platform.</p></article>
+      <article class="card svc reveal"><div class="ico">AUTO</div><h3>Email Marketing Automation</h3><p>Template development for welcome, abandoned-cart, post-purchase and win-back flows.</p></article>
+      <article class="card svc reveal"><div class="ico">SMS</div><h3>SMS Marketing Support</h3><p>Campaign and automation creative support for coordinated email and SMS journeys.</p></article>
+      <article class="card svc reveal"><div class="ico">AMP</div><h3>Interactive Email Development</h3><p>Interactive email experiences where supported by the receiving email client.</p></article>
+      <article class="card svc reveal"><div class="ico">LP</div><h3>Email Landing Pages</h3><p>Responsive campaign landing pages that continue the message from inbox to website.</p></article>
+      <article class="card svc reveal"><div class="ico">INT</div><h3>ESP Integration</h3><p>Template setup, merge-tag implementation and platform-specific content integration.</p></article>
+      <article class="card svc reveal"><div class="ico">QA</div><h3>Email QA &amp; Testing</h3><p>Pre-send checks for layout, links, images, responsiveness and dark-mode behavior.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Selected Email Campaigns</h2>
+      <p class="lead" style="padding-bottom:30px;">A selection of responsive email designs and newsletter campaigns.</p>
+    </div>
+    <div class="work">
+      <article class="card work-card reveal" data-cat="campaign">
+        <a class="preview preview-link" href="images/pri-accreditation-email.webp" target="_blank" rel="noopener" aria-label="View PRI accreditation email sample"><img src="images/pri-accreditation-email.webp" alt="PRI accreditation email campaign sample"></a>
+        <div class="work-body"><span class="tag">Corporate Email</span><h3>PRI Accreditation Campaign</h3><p class="meta">Corporate newsletter design with accreditation information, learning courses, news and calls to action.</p></div>
+      </article>
+      <article class="card work-card reveal" data-cat="newsletter">
+        <a class="preview preview-link" href="images/thrive-asheville-newsletter.webp" target="_blank" rel="noopener" aria-label="View Thrive Coworking Asheville newsletter sample"><img src="images/thrive-asheville-newsletter.webp" alt="THRIVE Coworking Asheville New Year newsletter email sample"></a>
+        <div class="work-body"><span class="tag">Newsletter</span><h3>THRIVE Coworking – Asheville</h3><p class="meta">Community newsletter featuring events, member highlights, local updates and promotional content.</p></div>
+      </article>
+      <article class="card work-card reveal" data-cat="newsletter">
+        <a class="preview preview-link" href="images/thrive-alpharetta-newsletter.webp" target="_blank" rel="noopener" aria-label="View Thrive Coworking Alpharetta newsletter sample"><img src="images/thrive-alpharetta-newsletter.webp" alt="THRIVE Coworking Alpharetta newsletter email sample"></a>
+        <div class="work-body"><span class="tag">Newsletter</span><h3>THRIVE Coworking – Alpharetta</h3><p class="meta">Branded community email with events, local stories, member spotlights and referral content.</p></div>
+      </article>
+      <article class="card work-card reveal" data-cat="campaign">
+        <a class="preview preview-link" href="images/medallion-product-premiere.webp" target="_blank" rel="noopener" aria-label="View Medallion product premiere email sample"><img src="images/medallion-product-premiere.webp" alt="Medallion 2026 Gold and Platinum product premiere email featuring Harlan, Quarter sawn Oak Expansion and Gossamer"></a>
+        <div class="work-body"><span class="tag">Product Campaign</span><h3>Medallion – 2026 Product Premiere</h3><p class="meta">Premium product announcement showcasing door styles, finishes and featured home collections.</p></div>
+      </article>
+      <article class="card work-card reveal" data-cat="campaign">
+        <a class="preview preview-link" href="images/pri-accreditation-mobile.webp" target="_blank" rel="noopener" aria-label="View PRI accreditation mobile email sample"><img src="images/pri-accreditation-mobile.webp" alt="PRI accreditation campaign mobile email layout"></a>
+        <div class="work-body"><span class="tag">Responsive Email</span><h3>PRI Accreditation – Mobile View</h3><p class="meta">Mobile-format version of the PRI accreditation campaign, featuring courses, news, webinars and membership information.</p></div>
+      </article>
+    </div>
+    <p class="note">Selected email design samples supplied for this portfolio. Project details are descriptive summaries of the visible designs.</p>
+  </div>
+</section>
+
+<!-- Platforms -->
+<section id="platforms">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Platform Expertise</span>
+      <h2>Built for the platforms you already use</h2>
+      <p class="lead">Templates and integrations tailored to each ESP's editor and merge tag system.</p>
+    </div>
+    <div class="plat">
+      <div class="reveal">Klaviyo</div>
+      <div class="reveal">HubSpot</div>
+      <div class="reveal">Mailchimp</div>
+      <div class="reveal">Omnisend</div>
+      <div class="reveal">Salesforce Marketing Cloud</div>
+      <div class="reveal">Marketo</div>
+      <div class="reveal">Pardot</div>
+      <div class="reveal">Braze</div>
+      <div class="reveal">Hubspot</div>
+      <div class="reveal">Iterable</div>
+      <div class="reveal">Campaign Monitor</div>
+      <div class="reveal">Customer.io</div>
+    </div>
+  </div>
+</section>
+
+<!-- Why -->
+<section id="why">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Why Choose Me</span>
+      <h2>Quality you can check in the inbox</h2>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><h3>Pixel-Perfect Coding</h3><p>Close attention to spacing, typography and alignment against the approved design.</p></article>
+      <article class="card reveal"><h3>Responsive Email Development</h3><p>Layouts that adapt to desktop, tablet and mobile screens.</p></article>
+      <article class="card reveal"><h3>Cross-Client Compatibility</h3><p>Testing and fallbacks for major email clients, including Outlook.</p></article>
+      <article class="card reveal"><h3>Clean &amp; Reusable Code</h3><p>Organized, commented markup your team can extend and maintain.</p></article>
+      <article class="card reveal"><h3>Outlook &amp; Dark Mode Support</h3><p>Handling for Outlook's rendering engine and dark mode color inversion.</p></article>
+      <article class="card reveal"><h3>Reliable Project Delivery</h3><p>Clear timelines, regular updates and clean handover files.</p></article>
+    </div>
+  </div>
+</section>
+
+
+<!-- Agency Partnerships -->
+<section id="agencies">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">For Agencies</span>
+      <h2>Your reliable email development partner</h2>
+      <p class="lead">Need dependable HTML email production for your client projects? I collaborate with email marketing agencies, digital agencies and design teams to turn approved designs into responsive, ESP-ready templates.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal"><h3>White-label Development</h3><p>Behind-the-scenes email coding support that fits your agency workflow and client relationship.</p></article>
+      <article class="card reveal"><h3>Flexible Project Support</h3><p>Support for one-off builds, recurring campaigns and larger batches of email templates.</p></article>
+      <article class="card reveal"><h3>ESP-ready Handover</h3><p>Organized HTML, image assets and platform-aware implementation notes for your team.</p></article>
+    </div>
+    <div style="margin-top:30px" class="reveal"><a href="#contact" class="btn btn-primary">Partner With Me</a></div>
+  </div>
+</section>
+
+<!-- Process -->
+<section>
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Development Process</span>
+      <h2>From design file to deployed email</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Receive Design</h3><p>Figma or PSD file and brief shared with me.</p></div>
+      <div class="step reveal"><h3>Analyze Layout</h3><p>Review structure, components and responsive behavior.</p></div>
+      <div class="step reveal"><h3>Develop HTML Email</h3><p>Build clean, table-based code with fallbacks.</p></div>
+      <div class="step reveal"><h3>Responsive &amp; Client Testing</h3><p>Check devices, email clients and dark mode.</p></div>
+      <div class="step reveal"><h3>Final Delivery</h3><p>Deliver tested files and ESP-ready templates.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section style="display:none;">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What clients say</h2>
+      <p class="lead">Client testimonials will appear here once approved by the clients who gave them.</p>
+    </div>
+    <div class="grid-3" style="margin-top:40px">
+      <article class="card placeholder reveal"><div class="quote-mark">&ldquo;</div><strong>Testimonial Placeholder</strong>Client name, company and role to be added with written permission.</article>
+      <article class="card placeholder reveal"><div class="quote-mark">&ldquo;</div><strong>Testimonial Placeholder</strong>Client name, company and role to be added with written permission.</article>
+      <article class="card placeholder reveal"><div class="quote-mark">&ldquo;</div><strong>Testimonial Placeholder</strong>Client name, company and role to be added with written permission.</article>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Have an Email Project in Mind?</h2>
+      <p class="lead">Tell me about your campaign, template or email development requirements. I'll get back to you to discuss the next steps.</p>
+      <ul class="links">
+        <li><a href="mailto:prafuljethva1991@gmail.com"><div><b>Email</b><small>prafuljethva1991@gmail.com</small></div></a></li>
+        <li><a href="https://www.linkedin.com/in/praful-jethva-b868b377" target="_blank" rel="noopener"><div><b>LinkedIn</b><small>https://www.linkedin.com/in/praful-jethva-b868b37</small></div></a></li>
+        <li><a href="https://wa.me/919712841486" target="_blank" rel="noopener"><div><b>WhatsApp</b><small>+91 97128 41486</small></div></a></li>
+      </ul>
+    </div>
+    <!-- To activate this form, replace YOUR_FORM_ID with your Formspree form ID. Until then, visitors can contact you using your email link. -->
+    <form class="card reveal" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <div class="field"><label for="name">Full Name *</label><input id="name" name="name" required autocomplete="name"></div>
+      <div class="field"><label for="email">Business Email *</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="company">Company Name</label><input id="company" name="company" autocomplete="organization"></div>
+      <div class="field"><label for="service">Required Service *</label>
+        <select id="service" name="service" required>
+          <option value="">Select a service</option>
+          <option>HTML Email Development</option><option>Responsive Email Templates</option><option>Figma to HTML</option><option>PSD to HTML</option><option>Outlook-Compatible Development</option><option>ESP Templates (Klaviyo, HubSpot, Mailchimp, Omnisend)</option><option>Salesforce Marketing Cloud / Pardot / Marketo</option><option>Email QA &amp; Testing</option><option>Other</option>
+        </select></div>
+      <div class="field full"><label for="esp">ESP Platform</label><input id="esp" name="esp" placeholder="e.g. Klaviyo, HubSpot, Braze"></div>
+      <div class="field full"><label for="details">Project Details *</label><textarea id="details" name="details" required placeholder="Timeline, number of templates, design file link, and anything else helpful"></textarea></div>
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Send Project Inquiry</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <div>
+        <div class="logo">PRAFUL <span>JETHVA</span></div>
+        <p style="color:var(--muted);font-size:.9rem;margin-top:6px">HTML Email Developer</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/praful-jethva-b868b377" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="mailto:prafuljethva1991@gmail.com" aria-label="Email">E</a>
+          <a href="https://wa.me/919712841486" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#platforms">Platforms</a><a href="#why">Why Choose Me</a><a href="#agencies">For Agencies</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="copy"><span>&copy; <span id="yr">2026</span> Praful Jethva. All rights reserved.</span><span>Designed &amp; coded by Praful Jethva</span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Header state + mobile drawer
+  var header = document.querySelector('header');
+  var drawer = document.getElementById('drawer');
+  var burger = document.querySelector('.burger');
+  window.addEventListener('scroll', function(){ header.classList.toggle('scrolled', window.scrollY > 20); }, {passive:true});
+  burger.addEventListener('click', function(){
+    var open = drawer.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ drawer.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }); });
+
+  // Reveal on scroll
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.12});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+
+  // Portfolio filter
+  document.querySelectorAll('.filters button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.filters button').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-f');
+      document.querySelectorAll('.work-card').forEach(function(c){
+        c.style.display = (f === 'all' || c.getAttribute('data-cat') === f) ? '' : 'none';
+      });
+    });
+  });
+
+  // Contact form (Formspree-compatible; set action to your form ID)
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('status');
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    if (form._gotcha && form._gotcha.value) return;
+    var fields = ['name','email','service','details'];
+    for (var i=0;i<fields.length;i++){
+      var f = form.elements[fields[i]];
+      if (!f.value.trim() || (f.type === 'email' && !f.checkValidity())) {
+        status.className = 'status err';
+        status.textContent = 'Please complete the required fields with a valid email.';
+        f.focus(); return;
+      }
+    }
+    if (form.action.indexOf('YOUR_FORM_ID') !== -1) {
+      status.className = 'status err';
+      status.textContent = 'The contact form is not connected yet. Please use the email link on this page.';
+      return;
+    }
+    status.className = 'status'; status.textContent = 'Sending...';
+    try {
+      var res = await fetch(form.action, {method:'POST', body:new FormData(form), headers:{'Accept':'application/json'}});
+      if (res.ok) { form.reset(); status.className='status ok'; status.textContent='Thanks! Your inquiry has been sent. I will reply soon.'; }
+      else throw new Error('bad');
+    } catch(err) {
+      status.className = 'status err';
+      status.textContent = 'Something went wrong. Please try again or email me directly.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
+-->
